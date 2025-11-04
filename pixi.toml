@@ -5,7 +5,7 @@ platforms = ["linux-64", "osx-64", "win-64", "osx-arm64"]
 
 [package]
 name = "sdl3"
-version = "3.2.26"  # Matches latest stable release tag
+version = "3.3.3"
 
 [package.build]
 backend = { name = "pixi-build-cmake", version = "0.3.*" }
@@ -16,7 +16,6 @@ extra-args = [
     "-DSDL_SHARED=ON",
     "-DSDL_STATIC=OFF",
     "-DSDL_TEST_LIBRARY=OFF",
-    # Subsystems auto-enabled via detected deps
 ]
 
 [package.host-dependencies]
