@@ -14,7 +14,7 @@ backend = { name = "pixi-build-cmake", version = "0.3.*" }
 extra-args = [
     "-DCMAKE_BUILD_TYPE=Release",
     "-DSDL_SHARED=ON",
-    "-DSDL_STATIC=OFF",
+    "-DSDL_STATIC=ON",
     "-DSDL_TEST_LIBRARY=OFF",
 ]
 
